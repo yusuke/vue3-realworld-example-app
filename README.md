@@ -6,6 +6,7 @@
 
 > ### [Vue3](https://v3.vuejs.org/) codebase containing real world examples (CRUD, auth, advanced patterns, etc) that adheres to the [RealWorld](https://github.com/gothinkster/realworld) spec and API.
 
+
 - [Demo](https://vue3-realworld-example-app-mutoe.vercel.app)
 - [RealWorld](https://github.com/gothinkster/realworld)
 
