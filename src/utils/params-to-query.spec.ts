@@ -10,6 +10,7 @@ describe('# params2query', () => {
 
     const result = params2query(params)
 
-    expect(result).toEqual('foo=bar&foo2=bar2')
+    // expect(result).toEqual('foo=bar&foo2=bar2')
+    expect(result).toEqual('foo=fail&foo2=bar2')
   })
 })
